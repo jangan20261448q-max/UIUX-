@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7e8d58">
+  <meta name="description" content="장안대학교 주변 공영·민영 주차장을 한눈에 찾아보세요.">
+  <title>주차 어디가? — 주차장 찾기</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="home-page">
+  <header class="topbar home-header">
+    <a class="brand" href="menu.html" aria-label="주차 어디가 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="../assets/parking-logo.png" alt="">
+      </span>
+      <span class="brand-name">주차 <strong>어디가?</strong></span>
+    </a>
+    <button class="home-menu-toggle" id="home-menu-toggle" type="button" aria-controls="home-nav" aria-expanded="false" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="top-nav home-nav" id="home-nav" aria-label="메인 메뉴">
+      <a class="nav-link" href="#features" data-menu-link>서비스 소개</a>
+      <a class="home-nav-cta" href="index.html" data-menu-link>주차장 찾기 <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="home-hero-copy">
+        <p class="home-eyebrow"><span class="live-dot"></span> 장안대학교 주변 주차장 안내</p>
+        <h1 id="hero-title">주차 고민은 가볍게,<br><span>도착은 여유롭게.</span></h1>
+        <p class="home-lead">장안대학교 주변 주차장을 한눈에 확인하고, 종류와 요금에 맞춰 편하게 찾아보세요.</p>
+        <a class="home-primary-cta" href="index.html">
+          주변 주차장 찾아보기
+          <span class="home-cta-arrow" aria-hidden="true">→</span>
+        </a>
+        <p class="home-caption">공영·민영 구분 · 무료·유료 필터 · 즐겨찾기</p>
+      </div>
+
+      <div class="home-visual" aria-label="공영 및 민영 주차장 위치 예시 지도">
+        <div class="home-map-card">
+          <div class="home-map-grid" aria-hidden="true"></div>
+          <svg class="home-map-art" viewBox="0 0 680 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path class="home-map-park" d="m440 20 180 5 38 130-150 38-92-78z"/>
+            <path class="home-map-park home-map-park-small" d="m25 300 110-40 76 74-36 125-137-25z"/>
+            <path class="home-map-water" d="M0 428c98-56 166-34 247 11s137 57 225 15 137-27 208 16v80H0z"/>
+            <path class="home-road home-road-main" d="m-20 130 720 235M235-30l125 580M-30 435 710 105"/>
+            <path class="home-road" d="m-10 245 700 20M80-20l72 570M520-20l-75 570M0 70l650 390M0 500l650-300"/>
+          </svg>
+          <span class="home-map-label home-label-campus">장안대학교</span>
+          <span class="home-map-label home-label-park">봉담호수공원</span>
+          <span class="home-map-label home-label-town">봉담읍</span>
+          <span class="home-radius" aria-hidden="true"></span>
+          <span class="home-campus-pin"><i></i>장안대학교</span>
+          <span class="home-parking-pin pin-public" aria-label="공영 주차장 위치">P</span>
+          <span class="home-parking-pin pin-private" aria-label="민영 주차장 위치">P</span>
+          <div class="home-map-legend">
+            <span><i class="legend-dot legend-public"></i>공영</span>
+            <span><i class="legend-dot legend-private"></i>민영</span>
+          </div>
+          <div class="home-float-card">
+            <span class="home-float-icon" aria-hidden="true">P</span>
+            <span><strong>내 주변 주차장</strong><small>필요한 조건으로 빠르게 검색</small></span>
+            <span class="home-float-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+        <span class="home-orbit home-orbit-one" aria-hidden="true"></span>
+        <span class="home-orbit home-orbit-two" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="home-features" id="features" aria-labelledby="features-title">
+      <div class="home-section-heading">
+        <p class="home-section-kicker">주차장 찾기, 더 간편하게</p>
+        <h2 id="features-title">필요한 정보만 쏙쏙</h2>
+        <p>주변 주차장을 확인하고 나에게 맞는 곳을 골라보세요.</p>
+      </div>
+      <div class="home-feature-grid">
+        <article class="home-feature-card">
+          <span class="home-feature-number">01</span>
+          <span class="home-feature-icon feature-icon-pin" aria-hidden="true">⌖</span>
+          <h3>주변 주차장 한눈에</h3>
+          <p>장안대학교를 기준으로 가까운 주차장 위치와 거리를 확인할 수 있어요.</p>
+        </article>
+        <article class="home-feature-card">
+          <span class="home-feature-number">02</span>
+          <span class="home-feature-icon feature-icon-filter" aria-hidden="true">☷</span>
+          <h3>조건에 맞게 간편 검색</h3>
+          <p>공영·민영 종류와 무료·유료 요금 조건으로 원하는 곳을 찾아보세요.</p>
+        </article>
+        <article class="home-feature-card">
+          <span class="home-feature-number">03</span>
+          <span class="home-feature-icon feature-icon-heart" aria-hidden="true">♡</span>
+          <h3>즐겨찾기로 저장</h3>
+          <p>자주 찾는 주차장을 저장해 두고 언제든 다시 확인할 수 있어요.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-bottom-cta" aria-label="주차장 검색 시작">
+      <div>
+        <p>주차할 곳을 찾고 있나요?</p>
+        <h2>지금 주변 주차장을 확인해 보세요.</h2>
+      </div>
+      <a class="home-primary-cta" href="index.html">주차장 검색하기 <span class="home-cta-arrow" aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="home-footer">
+    <a class="brand" href="menu.html" aria-label="주차 어디가 홈">
+      <span class="brand-name">주차 <strong>어디가?</strong></span>
+    </a>
+    <p>주차장 정보는 예시이며, 실제 운영 여부와 요금은 현장에 확인해 주세요.</p>
+  </footer>
+  <script src="../js/home.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7f5">
+  <meta name="description" content="선택한 주차장의 위치, 운영 정보와 수용 가능 차량 수를 확인하세요.">
+  <title>주차장 상세정보 — 주차 어디가?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="detail-page">
+  <header class="topbar detail-topbar">
+    <a class="brand" href="menu.html" aria-label="주차 어디가 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="../assets/parking-logo.png" alt="">
+      </span>
+      <span class="brand-name">주차 <strong>어디가?</strong></span>
+    </a>
+    <a class="detail-back" href="index.html"><span aria-hidden="true">←</span> 검색 목록</a>
+  </header>
+
+  <main class="detail-main">
+    <section class="detail-content" id="detail-content" aria-labelledby="detail-title" hidden>
+      <p class="detail-eyebrow"><span class="live-dot"></span> 주차장 상세정보</p>
+      <div class="detail-heading">
+        <div>
+          <h1 id="detail-title"></h1>
+          <div class="detail-badges" id="detail-badges"></div>
+        </div>
+        <a class="detail-map-link" id="detail-map-link" target="_blank" rel="noopener noreferrer" hidden>지도에서 보기 ↗</a>
+      </div>
+
+      <section class="capacity-card" aria-labelledby="capacity-title">
+        <div class="capacity-icon" aria-hidden="true">P</div>
+        <div>
+          <p class="capacity-label" id="capacity-title">총 수용 가능 차량 수</p>
+          <p class="capacity-value" id="capacity-value">확인 중</p>
+          <p class="capacity-note" id="capacity-note"></p>
+        </div>
+      </section>
+
+      <section class="detail-info-card" aria-labelledby="info-title">
+        <h2 id="info-title">주차장 정보</h2>
+        <dl class="detail-info-list">
+          <div><dt>주소</dt><dd id="detail-address"></dd></div>
+          <div><dt>거리</dt><dd id="detail-distance"></dd></div>
+          <div><dt>운영 시간</dt><dd id="detail-hours"></dd></div>
+          <div><dt>요금</dt><dd id="detail-fee"></dd></div>
+        </dl>
+      </section>
+
+      <aside class="detail-source">
+        <strong>수용 대수 데이터 출처</strong>
+        <p>공공데이터포털의 전국주차장정보표준데이터에서 제공하는 전체 주차구획수 기준입니다. 실시간 잔여 주차면 수가 아니며, 현재 장소와 공식 자료의 일치가 확인된 경우에만 대수를 표시합니다.</p>
+        <a href="https://www.data.go.kr/data/15012896/standard.do" target="_blank" rel="noopener noreferrer">공식 데이터 확인하기 ↗</a>
+      </aside>
+    </section>
+
+    <section class="detail-empty" id="detail-empty" aria-live="polite">
+      <span class="detail-empty-icon" aria-hidden="true">P</span>
+      <h1 id="detail-empty-title">주차장 정보를 찾을 수 없어요</h1>
+      <p id="detail-empty-message">검색 목록에서 주차장을 다시 선택해 주세요.</p>
+      <a class="home-primary-cta" href="index.html">주차장 검색으로 돌아가기 <span class="home-cta-arrow" aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <script src="../js/detail.js"></script>
+</body>
+</html>
