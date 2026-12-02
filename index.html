@@ -72,6 +72,7 @@
               <select id="manage-type" required>
                 <option value="공영">공영</option>
                 <option value="민영">민영</option>
+                <option value="기타">기타</option>
               </select>
             </label>
             <label class="manage-field">
@@ -111,6 +112,7 @@
           <button class="filter-chip is-selected" type="button" data-type-filter="all" aria-pressed="true">전체 <span id="all-count">0</span></button>
           <button class="filter-chip" type="button" data-type-filter="공영" aria-pressed="false">공영</button>
           <button class="filter-chip" type="button" data-type-filter="민영" aria-pressed="false">민영</button>
+          <button class="filter-chip" type="button" data-type-filter="기타" aria-pressed="false">기타</button>
         </div>
         <div class="filter-row price-filter-row" role="group" aria-label="주차 요금 필터">
           <span class="filter-label">요금</span>
@@ -178,7 +180,7 @@
             <div class="map-legend" aria-label="지도 마커 범례">
               <span><i class="legend-dot legend-public"></i>공영</span>
               <span><i class="legend-dot legend-private"></i>민영</span>
-              <span><i class="legend-dot legend-unknown"></i>미분류</span>
+              <span><i class="legend-dot legend-unknown"></i>기타</span>
             </div>
           </div>
           <div class="map-zoom" aria-label="지도 확대·축소">
