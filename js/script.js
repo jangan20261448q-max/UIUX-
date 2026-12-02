@@ -150,7 +150,7 @@
         && typeof lot.id === "string"
         && typeof lot.name === "string"
         && typeof lot.address === "string"
-        && (lot.type === "공영" || lot.type === "민영" || lot.type === "기타")
+        && typeof lot.type === "string"
         && (lot.isFree === true || lot.isFree === false || lot.isFree === null)
         && Number.isFinite(lot.distance)
         && typeof lot.fee === "string"
@@ -158,7 +158,7 @@
       );
       if (!isValidList) throw new TypeError("저장된 주차장 데이터 형식이 올바르지 않습니다.");
 
-      return parsed.map((lot) => ({ ...lot, isManaged: true }));
+      return parsed.map((lot) => ({ ...lot, type: ["공영", "민영", "기타"].includes(lot.type) ? lot.type : "기타", isManaged: true }));
     } catch (error) {
       console.error("저장된 주차장 데이터를 불러오지 못했습니다.", error);
       return DEFAULT_PARKING_LOTS.map((lot) => ({ ...lot }));
@@ -365,7 +365,7 @@
 
     info.title.textContent = lot.name;
 
-    const typeLabel = lot.type === "공영" || lot.type === "민영" ? lot.type : "미분류";
+    const typeLabel = ["공영", "민영", "기타"].includes(lot.type) ? lot.type : "기타";
     const typeClass = lot.type === "공영" ? "public" : lot.type === "민영" ? "private" : "unknown";
     const priceLabel = lot.isFree === null ? "요금 정보 없음" : lot.isFree ? "무료" : "유료";
     info.badges.replaceChildren(
