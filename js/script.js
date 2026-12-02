@@ -150,7 +150,7 @@
         && typeof lot.id === "string"
         && typeof lot.name === "string"
         && typeof lot.address === "string"
-        && (lot.type === "공영" || lot.type === "민영")
+        && (lot.type === "공영" || lot.type === "민영" || lot.type === "기타")
         && (lot.isFree === true || lot.isFree === false || lot.isFree === null)
         && Number.isFinite(lot.distance)
         && typeof lot.fee === "string"
@@ -247,7 +247,7 @@
     const titleLink = createDetailLink(lot, "parking-name-link", lot.name);
     title.append(titleLink);
 
-    const typeLabel = lot.type === "공영" || lot.type === "민영" ? lot.type : "미분류";
+    const typeLabel = ["공영", "민영", "기타"].includes(lot.type) ? lot.type : "기타";
     const typeClass = lot.type === "공영" ? "public" : lot.type === "민영" ? "private" : "unknown";
     const priceLabel = lot.isFree === null ? "요금 정보 없음" : lot.isFree ? "무료" : "유료";
     const badges = createElement("div", "parking-badges");
@@ -429,7 +429,7 @@ function applyExampleMapTransform() {
     const type = createElement(
       "span",
       `kakao-info-type ${lot.type === "공영" ? "type-public" : lot.type === "민영" ? "type-private" : "type-unknown"}`,
-      lot.type === "공영" || lot.type === "민영" ? lot.type : "종류 정보 없음",
+      ["공영", "민영", "기타"].includes(lot.type) ? lot.type : "기타",
     );
     const address = createElement("span", "kakao-info-address", lot.address);
     content.append(title, type, address);
