@@ -33,7 +33,7 @@
   elements.empty.hidden = true;
   elements.title.textContent = parking.name || "이름 정보 없음";
 
-  const typeLabel = parking.type === "공영" || parking.type === "민영" ? parking.type : "종류 정보 없음";
+  const typeLabel = ["공영", "민영", "기타"].includes(parking.type) ? parking.type : "기타";
   const typeClass = parking.type === "공영" ? "type-public" : parking.type === "민영" ? "type-private" : "type-unknown";
   const typeBadge = document.createElement("span");
   typeBadge.className = `detail-badge ${typeClass}`;
