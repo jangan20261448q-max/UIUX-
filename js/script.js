@@ -522,8 +522,10 @@ function applyExampleMapTransform() {
       ? "카카오 검색 결과와 직접 등록한 정보가 함께 표시됩니다. 직접 등록한 정보는 실제 좌표가 없어 지도 마커에는 표시되지 않습니다."
       : "현재 목록은 예시 정보입니다. 직접 등록한 정보는 이 브라우저에 저장되며, 지도 마커에는 표시되지 않습니다.";
     document.querySelectorAll("[data-price-filter]").forEach((button) => {
-      button.disabled = usingKakaoMap;
-      button.title = usingKakaoMap ? "카카오 장소 검색에서는 요금 정보를 제공하지 않습니다." : "";
+      button.disabled = false;
+      button.title = usingKakaoMap
+        ? "요금 정보가 등록된 주차장만 무료/유료 필터에 표시됩니다."
+        : "";
     });
 
     const isEmpty = visibleLots.length === 0;
@@ -644,7 +646,7 @@ function applyExampleMapTransform() {
     const searchableText = `${place.place_name || ""} ${place.category_name || ""}`;
     if (searchableText.includes("공영")) return "공영";
     if (searchableText.includes("민영")) return "민영";
-    return "미분류";
+    return "기타";
   }
 
   function searchKakaoPlaces(keyword) {
